@@ -176,6 +176,10 @@ Sets the Showdown highlight style CSS. (This section needs more info).
 
 This is the directory of your static site output files.
 
+## Deleting Pages & Static Content
+
+Deleting a file from the `source/` directory and running `steelsky` will remove this file from the generated `listing.json`. However the old file will **NOT** be deleted from the `out/` directory. In order to remove the file from your static output it will either need to be manually deleted or you will need to manually purge the entire output directory before generating a new set of static files. 
+
 ## Directory Listing
 
 Every file that is processed or copied by SteelSky will be included in a file called `listing.json` in the root of the output path.
